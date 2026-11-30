@@ -1,3 +1,11 @@
+- date: "2026-11-30"
+  summary: "The S&P 500 opened 0.42% above Friday’s close and the Dow Jones Industrial Average opened 0.47% higher. Nasdaq-100 futures gained 0.22% at their recorded open. The Cboe Volatility Index opened 2.31% lower, while gold rose 1.22% and West Texas Intermediate crude gained 0.45%. The 10-year Treasury yield edged down 0.2 basis points to 4.934%, a relative decline of 0.04%. The U.S. dollar index rose 0.02%, and Bitcoin fell 2.19% from midnight UTC to $58,639 at collection."
+  key_observation: "Technology stocks carried the rebound into month-end. The Nasdaq Composite led for a second straight session and Anthropic reached a new closing high, while the Dow and small caps barely moved after joining Friday’s broad rally."
+  market_notes:
+    - "The Nasdaq Composite gained 1.4% to close at 24,479.21, building on Friday’s 2.3% advance, while the S&P 500 added 47.24 points to finish at 7,344.73."
+    - "The Dow gave back most of its opening gain to finish just 49 points higher at 50,823.73, and the small-cap Russell 2000 added less than one point to close at 2,751.26."
+    - "Anthropic closed above its $97.17 first-day finish for the first time since its November 19 debut, though its $115.10 intraday high from that session remained higher."
+
 - date: "2026-11-27"
   summary: "The S&P 500 opened 1.11% above Wednesday’s close and the Dow Jones Industrial Average opened 0.55% higher. Nasdaq-100 futures slipped 0.12% at their recorded open. The Cboe Volatility Index opened 7.13% lower, while gold gained 2.38% and West Texas Intermediate crude rose 0.49%. The 10-year Treasury yield rose 5.4 basis points to 4.902%, a relative increase of 1.11%. The U.S. dollar index gained 0.15%, and Bitcoin fell 1.17% from midnight UTC to $59,787 at collection."
   key_observation: "Friday’s broad rebound helped the S&P 500 recover about 59% of the previous week’s losses. The index regained 387 of the 651 points it had lost, with advances across technology stocks, blue chips and small caps during the shortened session."
