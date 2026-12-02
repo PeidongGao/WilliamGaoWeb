@@ -38,5 +38,10 @@
     "serve": "LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8 bundle exec jekyll serve --config _config.yml,_config.dev.yml",
     "test": "node --test workers/markdown-negotiation/worker.test.mjs tests/dashboard.test.cjs tests/fingerprint.test.cjs"
   },
-  "private": true
+  "private": true,
+  "overrides": {
+    "miniflare": {
+      "ws": "8.23.1"
+    }
+  }
 }
