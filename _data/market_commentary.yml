@@ -1,3 +1,12 @@
+- date: "2026-12-03"
+  summary: "The U.S. warning about AI advances in cryptography was the clearest trigger for Bitcoin’s plunge. Bitcoin fell 9.04% from midnight UTC to the tracker reading. At the open, the S&P 500 fell 0.60%, the Dow lost 0.79%, and Nasdaq-100 futures gained 0.24%. The VIX rose 1.25%, gold fell 1.26%, and WTI crude slipped 0.74%. The 10-year Treasury yield fell 5.2 basis points to 5.024%, while the dollar index edged up 0.002%."
+  key_observation: "With no confirmed Bitcoin breach, investors faced uncertainty about the future security of the signatures that protect ownership, and forced sales by leveraged traders turned that repricing into a steeper decline."
+  market_notes:
+    - "On Wednesday, the National Security Agency urged operators of national security systems to accelerate their shift to quantum-resistant cryptography after AI labs privately disclosed new findings, and major technology companies backed the guidance."
+    - "Officials left the affected systems unnamed and said the advances posed no immediate, widespread threat, leaving Bitcoin holders to assess the longer-term risk to the digital signatures that authorize transfers."
+    - "Bitcoin fell from $58,868 at midnight UTC to $53,549 when the tracker sampled it, and its reported intraday loss approached 14% as the total value of the crypto market fell below $2 trillion."
+    - "By early Thursday, roughly 90% of the $1.8 billion in crypto futures positions liquidated over 24 hours were bets on rising prices, so exchanges closing those undercollateralized positions added selling pressure as prices fell."
+
 - date: "2026-12-02"
   summary: "The December 2 session felt lackluster after Tuesday’s chip-led rebound. At the open, the S&P 500 fell 0.18%, Nasdaq-100 futures slipped 0.30%, and the Dow edged up 0.03%. The VIX rose 3.12%, gold gained 0.15%, the dollar index added 0.02%, and WTI crude slipped 0.07%. The 10-year Treasury yield eased 0.6 basis points to 5.048%, while Bitcoin fell 0.44% from midnight UTC."
   key_observation: "What stood out was how little of Tuesday’s momentum carried into the major indexes as the dollar kept climbing, even though most stocks advanced and the liquidity indicators gave a mixed reading."
