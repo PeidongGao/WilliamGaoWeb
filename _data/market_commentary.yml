@@ -1,3 +1,11 @@
+- date: "2026-12-08"
+  summary: "Large caps rebounded Tuesday, but small caps closed lower as investors waited for Wednesday’s Federal Reserve rate decision. At the open, the S&P 500 rose 0.18%, Nasdaq-100 futures gained 0.76%, and the Dow edged up 0.06%. The VIX fell 3.74%, gold slipped 0.02%, and the 10-year Treasury yield held at 5.004%. The dollar index rose 0.14%, WTI crude gained 0.83%, and Bitcoin added 0.25% during the evening sampling window."
+  key_observation: "The Nasdaq Composite led the rebound and the Dow also gained, yet the Russell 2000 finished lower, giving investors in smaller companies a different view of the same session."
+  market_notes:
+    - "The Nasdaq Composite closed up 0.84%, the Dow gained 0.63%, and the S&P 500 added 0.48%, while the Russell 2000 fell 0.32%, leaving a gap of more than a percentage point between the Nasdaq and small caps."
+    - "The Federal Reserve began its two-day meeting on Tuesday, so investors went into the close still weighing the prospect of a rate increase ahead of Wednesday’s 2 p.m. Eastern announcement and 2:30 p.m. press conference."
+    - "Bitcoin edged up from $47,294 to $47,413 between 7 p.m. and about 8:10 p.m. Eastern, a roughly 70-minute window after the U.S. stock market had closed."
+
 - date: "2026-12-07"
   summary: "The S&P 500 opened 0.52% lower, Nasdaq-100 futures slipped 0.05% at their open, and the Dow Jones Industrial Average opened 0.09% higher. The Cboe Volatility Index rose 2.63% and gold futures gained 1.12% at their respective opens. The 10-year Treasury yield opened 0.36% below its prior level, the U.S. Dollar Index fell 0.24%, and West Texas Intermediate crude rose 0.26%. Bitcoin fell 1.08% during the evening sampling window."
   key_observation: "Technology stocks extended their losses on Monday, with semiconductor selling especially pronounced in Taiwan and the United States, while Bitcoin held part of its rebound from the recent selloff."
