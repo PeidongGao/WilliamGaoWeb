@@ -1,3 +1,13 @@
+- date: "2026-12-10"
+  summary: "The S&P 500 opened 0.72% lower and the Dow fell 0.84% at the open. Across the tracker’s opening readings, Nasdaq-100 futures fell 3.50%, the Volatility Index rose 4.68%, and the 10-year Treasury yield rose 2.2 basis points to 4.959%. Dollar Index futures gained 0.94%, while gold fell 2.55% and West Texas Intermediate crude fell 0.78%. Bitcoin traded 1.07% above its UTC open at the evening reading."
+  key_observation: "Wednesday’s recovery gave way to a broad selloff as inflation kept further Fed hikes in view, a stalled AI project exposed the cost of financing construction, and the dollar reached a 21-month high."
+  market_notes:
+    - "Selling intensified after the open, leaving the S&P 500 down 2.91%, the Dow down 1,587 points, and the Nasdaq Composite and Russell 2000 each down about 3%, with nearly 95% of S&P 500 stocks declining."
+    - "The Fed raised its target range to 4.00%–4.25% on Wednesday, and its median projection implied two more quarter-point hikes in 2027 even as officials expected inflation to ease."
+    - "November consumer prices fell 0.1% as gasoline dropped 8.6%, but shelter rose 0.4% and core prices rose 0.2%, nudging the market-implied probability of a January hike from about 76% to 80%."
+    - "Stock futures were already lower before the inflation release after Nscale paused a West Virginia data center to secure financing, putting equipment orders in question and helping explain Caterpillar’s 7.8% decline."
+    - "The cash Dollar Index rose 1.07% to 105.71, with the euro’s 1.23% fall accounting for roughly two-thirds of the gain, while demand for Treasuries pulled the 10-year yield back to 4.919%."
+
 - date: "2026-12-09"
   summary: "The Federal Reserve delivered the expected quarter-point hike, but its new projections pointed to two more hikes in 2027. Before the decision, the S&P 500 opened down 0.24%, Nasdaq-100 futures slipped 0.08%, and the Dow fell 0.21%. The VIX rose 4.03%, gold fell 0.34%, and the 10-year Treasury yield eased 2.9 basis points to 4.975%. The dollar index gained 0.04%, WTI crude slipped 0.02%, and Bitcoin was up 6.67% from midnight UTC at the morning reading."
   key_observation: "Investors had expected Wednesday’s hike. What they had to absorb at 2 p.m. was a higher projected rate path for next year. The S&P 500 fell as much as 1.4% after the announcement, then recovered to finish just 0.99 points higher at 7,258.07."
