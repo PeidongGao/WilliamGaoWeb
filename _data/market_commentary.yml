@@ -1,3 +1,13 @@
+- date: "2026-12-11"
+  summary: "Semiconductor stocks rebounded 4.2% Friday, while the S&P 500 Banks Index entered a bear market and small caps fell again. At the open, the S&P 500 slipped 0.15%, Nasdaq-100 futures fell 0.28%, and the Dow lost 0.37%. The Volatility Index rose 4.35%. Gold fell 1.09%, the U.S. Dollar Index eased 0.04%, and West Texas Intermediate crude dropped 0.66%. The 10-year Treasury yield opened 2.4 basis points lower at 4.905%. Bitcoin traded 0.73% above its midnight UTC open at the evening reading."
+  key_observation: "The Nasdaq recovered about 35% of Thursday’s point loss, but the S&P 500 recovered only 9%, and both the Dow and the Russell 2000 lost more ground."
+  market_notes:
+    - "Broadcom rallied 8.7% and Micron gained 6.6%, helping lift the Nasdaq Composite 1.09%, while the S&P 500 gave up three-quarters of its intraday gain to close up 0.28%."
+    - "The S&P 500 Banks Index fell another 0.8%, leaving it 20.6% below its August closing high, as the Dow slipped 0.31% and the Russell 2000 lost 0.26%."
+    - "Oil traders saw less risk of supply disruptions after the U.S. House voted to limit military involvement in Iran, and West Texas Intermediate crude settled 5.75% lower at $77.20 a barrel."
+    - "Cheaper fuel helped United Airlines climb 10.8%, while Chevron fell 5.5% and the 10-year Treasury yield eased to 4.88%."
+    - "Even as oil prices plunged, the market-implied probability of a January Federal Reserve rate hike rose from 75.8% to 80.4% as Governors Christopher Waller and Lisa Cook stressed persistent inflation risks."
+
 - date: "2026-12-10"
   summary: "The S&P 500 opened 0.72% lower and the Dow fell 0.84% at the open. Across the tracker’s opening readings, Nasdaq-100 futures fell 3.50%, the Volatility Index rose 4.68%, and the 10-year Treasury yield rose 2.2 basis points to 4.959%. Dollar Index futures gained 0.94%, while gold fell 2.55% and West Texas Intermediate crude fell 0.78%. Bitcoin traded 1.07% above its UTC open at the evening reading."
   key_observation: "Wednesday’s recovery gave way to a broad selloff as inflation kept further Fed hikes in view, a stalled AI project exposed the cost of financing construction, and the dollar reached a 21-month high."
