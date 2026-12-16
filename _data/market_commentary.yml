@@ -1,3 +1,13 @@
+- date: "2026-12-14"
+  summary: "U.S. stocks opened higher on Monday and closed near their session lows. At the open, the S&P 500 rose 0.22% and the Dow gained 0.05%, while Nasdaq-100 futures slipped 0.04%. The VIX fell 3.01% and gold lost 1.54%. The U.S. Dollar Index rose 0.43% and West Texas Intermediate crude gained 0.26%. The 10-year Treasury yield opened 0.2 basis points lower at 4.881%. At the evening reading, Bitcoin was 0.30% below its midnight UTC open."
+  key_observation: "Anthropic’s rally and Nvidia’s retreat exposed a divide in the AI boom between confidence in demand for computing power and doubts about financing the data centers to supply it."
+  market_notes:
+    - "The S&P 500 erased a 0.86% morning gain to close down 1.15% at 6,984.58, less than a point above its low, while the Dow fell 494 points and the Nasdaq Composite lost 1.18%."
+    - "Anthropic rose 1.29% to $123.21 after several Wall Street analysts recommended buying the shares, while Nvidia fell 3.07% to $123.62, down 48.3% from its October closing high."
+    - "Nvidia-backed Nscale had already secured a $45 billion deal to supply Anthropic with computing power when it paused construction at a West Virginia data center last week for lack of financing."
+    - "JPMorgan Chase fell 2.91% and Goldman Sachs lost 1.79% as the KBW Nasdaq Regional Banking Index extended its losing streak to 11 sessions."
+    - "St. Louis Fed President Alberto Musalem said several more rate increases may be needed to curb inflation, and traders put the odds of a quarter-point hike in January at about 83%."
+
 - date: "2026-12-11"
   summary: "Semiconductor stocks rebounded 4.2% Friday, while the S&P 500 Banks Index entered a bear market and small caps fell again. At the open, the S&P 500 slipped 0.15%, Nasdaq-100 futures fell 0.28%, and the Dow lost 0.37%. The Volatility Index rose 4.35%. Gold fell 1.09%, the U.S. Dollar Index eased 0.04%, and West Texas Intermediate crude dropped 0.66%. The 10-year Treasury yield opened 2.4 basis points lower at 4.905%. Bitcoin traded 0.73% above its midnight UTC open at the evening reading."
   key_observation: "The Nasdaq recovered about 35% of Thursday’s point loss, but the S&P 500 recovered only 9%, and both the Dow and the Russell 2000 lost more ground."
