@@ -1,3 +1,13 @@
+- date: "2026-12-18"
+  summary: "U.S. stocks rallied for a third straight day. The Nasdaq Composite gained 1.92%, the S&P 500 rose 1.46% and the Dow added 1.23%. Opening gains were modest for the S&P 500 (0.04%), Nasdaq-100 futures (0.56%) and the Dow (0.38%). The Cboe Volatility Index opened 3.97% higher and the U.S. Dollar Index slipped 0.002%. Gold futures fell 0.46% and West Texas Intermediate crude futures lost 1.06%. The 10-year Treasury yield opened 0.8 basis points higher at 4.979%. Bitcoin rose 1.26% between 7 p.m. in New York (midnight UTC) and about 8:11 p.m."
+  key_observation: "The breadth of Friday’s rebound was clearest at 10:11 a.m. in New York, when the Philadelphia Semiconductor Index was down 3.3% and the S&P 500 was already up 0.3%."
+  market_notes:
+    - "The chip index recovered to close up 0.14% even as Micron fell 6.22% after warning that financing constraints and data center regulations were weighing on demand for flash memory."
+    - "Anthropic jumped 12.78% to a record $155.07, lifting its market value above $2 trillion for the first time ahead of its addition to the Nasdaq-100 on Monday."
+    - "“Triple witching” occurs on the third Friday of March, June, September and December, when three types of U.S. derivatives expire together — individual stock options, stock index options and stock index futures."
+    - "A fund that sells expiring December futures and buys March contracts generates two trades to maintain the same exposure, while dealers may also trade shares to adjust their hedges."
+    - "Buying by index funds ahead of Monday’s Nasdaq-100 reshuffle may have amplified Anthropic’s late surge, with the stock climbing 4.2% in the final minutes alone."
+
 - date: "2026-12-17"
   summary: "All 11 S&P 500 sectors advanced Thursday as the Philadelphia Semiconductor Index surged 8.7%. At the open, the S&P 500 rose 1.17%, Nasdaq-100 futures gained 1.29% and the Dow added 0.65%. The VIX fell 4.25% and the U.S. Dollar Index slipped 0.54%. Gold futures rose 1.01% and West Texas Intermediate crude gained 0.45%. The 10-year Treasury yield opened 5.6 basis points higher at 4.951%. By evening, Bitcoin was 0.82% above its midnight UTC open."
   key_observation: "The higher memory prices that helped Micron post record earnings also mean data center operators must earn more from AI services to achieve the same return on their investment."
