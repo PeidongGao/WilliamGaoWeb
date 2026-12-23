@@ -1,3 +1,13 @@
+- date: "2026-12-22"
+  summary: "The Philadelphia Semiconductor Index fell 4.57% on Tuesday. The S&P 500 lost 0.42% despite gains in most of its stocks. At the open, the S&P 500 fell 0.48%, Nasdaq-100 futures slipped 0.04% and the Dow edged down 0.03%. The VIX rose 2.94%, the 10-year Treasury yield rose 0.24% to 5.022% and the dollar index gained 0.02%. Gold fell 0.01% and WTI crude lost 0.18%. Bitcoin fell 1.54% from midnight to 01:10 UTC on December 23."
+  key_observation: "For Nvidia, tighter export controls threaten a future return to China’s data center market, while chipmaking equipment suppliers stand to lose orders and service revenue from existing customers."
+  market_notes:
+    - "After Monday’s close, the House voted 331–0 to send the Export Controls Modernization Act to President Trump, who had yet to commit to signing it on Tuesday."
+    - "The bill would block sales of Blackwell-class processors to customers in China and require the Commerce Department to notify Congress at least 15 days before approving H200 licenses for Chinese buyers."
+    - "The bill would give the Commerce Department 60 days after enactment to set licensing rules for Chinese customers renting access abroad to advanced chips under U.S. jurisdiction above a specified computing threshold."
+    - "Nvidia fell 4.60% even though it had stopped shipping H200 chips to China in November and already excluded Chinese data center processor sales from its $130 billion quarterly revenue forecast."
+    - "The bill would require licenses to service certain machines in China, which accounted for 35% of Lam Research’s revenue and 23% of ASML’s system sales in the September quarter."
+
 - date: "2026-12-21"
   summary: "U.S. stocks rose for a fourth straight session on Monday. The S&P 500 opened 0.60% higher and the Dow gained 0.29% at the open. The switch from December to March contracts accounted for nearly all of the 2.76% opening gap in Nasdaq-100 futures. The March contract itself opened just 0.03% higher. The Cboe Volatility Index opened up 2.01% and the U.S. Dollar Index gained 0.13%. Gold futures were flat, West Texas Intermediate crude rose 0.41% and the 10-year Treasury yield opened 2.8 basis points higher at 5.007%. Bitcoin fell 0.41% between 7 p.m. and 8:10 p.m. in New York."
   key_observation: "Even after Monday’s selloff, Anthropic looked expensive at roughly $2 trillion, or 57 times trailing sales, as its adjusted operating margin narrowed from 19.3% in the second quarter to 14.5% in the third."
