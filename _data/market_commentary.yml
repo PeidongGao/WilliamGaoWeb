@@ -1,3 +1,13 @@
+- date: "2026-12-23"
+  summary: "The Nasdaq Composite rallied 1.14% on Wednesday, the S&P 500 gained 0.82% and the Dow rose 0.65%. At their respective opens, the S&P 500 slipped 0.02%, Nasdaq-100 futures gained 0.24% and the Dow added 0.12%. The VIX fell 0.52%. Gold rose 0.24%, the 10-year Treasury yield climbed 0.22% to 5.022%, the dollar index edged up 0.02% and WTI crude gained 0.05%. Bitcoin rose 0.18% from midnight to about 01:11 UTC on December 24."
+  key_observation: "The Nasdaq Composite erased Tuesday’s losses even as 2,460 Nasdaq stocks fell and only 2,225 rose, while advancers outnumbered decliners by more than two to one on the New York Stock Exchange."
+  market_notes:
+    - "Nvidia rose 4.36%, recovering 90% of Tuesday’s loss, while the VanEck Semiconductor ETF (SMH) gained 1.76% and recovered just 35% of its decline."
+    - "SpaceX rose 3.03% to $154.91 amid reports of talks over a major Nvidia chip purchase, closing above Monday’s $151.77 despite Tuesday’s selloff."
+    - "Anthropic surged 10.92% to $152.91 as Jefferies reiterated its buy rating following Monday’s release of Claude Opus 5.6 and Sonnet 5.6 at unchanged prices."
+    - "Anthropic also revised Claude’s constitution on Monday, spelling out when autonomous agents should seek human approval and report misconduct by other agents."
+    - "The U.S. personal consumption expenditures price index rose just 0.1% in November but remained 3.8% above a year earlier, with traders pricing in roughly an 85% chance of a January Federal Reserve rate hike."
+
 - date: "2026-12-22"
   summary: "The Philadelphia Semiconductor Index fell 4.57% on Tuesday. The S&P 500 lost 0.42% despite gains in most of its stocks. At the open, the S&P 500 fell 0.48%, Nasdaq-100 futures slipped 0.04% and the Dow edged down 0.03%. The VIX rose 2.94%, the 10-year Treasury yield rose 0.24% to 5.022% and the dollar index gained 0.02%. Gold fell 0.01% and WTI crude lost 0.18%. Bitcoin fell 1.54% from midnight to 01:10 UTC on December 23."
   key_observation: "For Nvidia, tighter export controls threaten a future return to China’s data center market, while chipmaking equipment suppliers stand to lose orders and service revenue from existing customers."
